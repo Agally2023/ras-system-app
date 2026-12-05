@@ -122,3 +122,7 @@ The APK is built with `VITE_AUTO_LOGIN_EMAIL` / `VITE_AUTO_LOGIN_PASSWORD`, so i
 ## Studio 5000 program
 
 `plc/studio5000/` generates a Rockwell Studio 5000 Logix Designer program (`RAS_Hatchery.L5X`) from this project's tags, farm standards and control loops, with an I/O list. See `plc/studio5000/README.md`.
+
+## Updates tab
+
+The **Updates** tab (web, Windows and Android) shows the build the device runs, checks GitHub for a newer one, lists what changed, and links to the newest Windows installer, Android APK and Studio 5000 program. Web updates on reload; Windows and Android update by installing the newest installer over the old one.

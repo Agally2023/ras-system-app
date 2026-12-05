@@ -11,6 +11,7 @@ import Simulator from './pages/Simulator'
 import Scada from './pages/Scada'
 import Dcs from './pages/Dcs'
 import Plan from './pages/Plan'
+import Updates from './pages/Updates'
 
 export default function App() {
   const { session, role, loading } = useAuth()
@@ -32,6 +33,7 @@ export default function App() {
         <NavLink to="/scada">SCADA</NavLink>
         <NavLink to="/dcs">DCS</NavLink>
         <NavLink to="/plan">PLC plan</NavLink>
+        <NavLink to="/updates">Updates</NavLink>
         {!NO_LOGIN && <NavLink to="/admin">Admin</NavLink>}
       </nav>
       <Routes>
@@ -42,6 +44,7 @@ export default function App() {
         <Route path="/scada" element={<Scada />} />
         <Route path="/dcs" element={<Dcs />} />
         <Route path="/plan" element={<Plan />} />
+        <Route path="/updates" element={<Updates />} />
         <Route path="/admin" element={<Admin />} />
         <Route path="*" element={<Navigate to="/" />} />
       </Routes>
