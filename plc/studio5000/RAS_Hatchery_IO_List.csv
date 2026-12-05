@@ -1,0 +1,64 @@
+Tag,Description,Type,Unit,Range low,Range high,Alarm low,Alarm high,Priority,Module (suggested),Channel,Logix tag
+PT100,Pump discharge pressure,AI 4-20 mA,bar,0,4,0.15,1,high,AI01,0,AI01:I.Ch0Data
+FT100,Total supply flow,AI 4-20 mA,L/min,0,1000,336,504,high,AI01,1,AI01:I.Ch1Data
+TT100,Sump water temperature,AI 4-20 mA,C,0,50,26,31,high,AI01,2,AI01:I.Ch2Data
+AT100,Sump dissolved oxygen,AI 4-20 mA,mg/L,0,20,5,12,critical,AI01,3,AI01:I.Ch3Data
+Line[0].FT,Line 1A flow,AI 4-20 mA,L/min,0,300,56,84,high,AI01,4,AI01:I.Ch4Data
+Line[0].PT,Line 1A header pressure,AI 4-20 mA,bar,0,2.5,0.08,0.6,high,AI01,5,AI01:I.Ch5Data
+Line[0].TT,Line 1A temperature,AI 4-20 mA,C,0,50,26,31,high,AI01,6,AI01:I.Ch6Data
+Line[0].DOin,Line 1A inlet dissolved oxygen,AI 4-20 mA,mg/L,0,20,6,12,high,AI01,7,AI01:I.Ch7Data
+Line[0].DOout,Line 1A overflow dissolved oxygen,AI 4-20 mA,mg/L,0,20,5,12,critical,AI02,0,AI02:I.Ch0Data
+Line[1].FT,Line 1B flow,AI 4-20 mA,L/min,0,300,56,84,high,AI02,1,AI02:I.Ch1Data
+Line[1].PT,Line 1B header pressure,AI 4-20 mA,bar,0,2.5,0.08,0.6,high,AI02,2,AI02:I.Ch2Data
+Line[1].TT,Line 1B temperature,AI 4-20 mA,C,0,50,26,31,high,AI02,3,AI02:I.Ch3Data
+Line[1].DOin,Line 1B inlet dissolved oxygen,AI 4-20 mA,mg/L,0,20,6,12,high,AI02,4,AI02:I.Ch4Data
+Line[1].DOout,Line 1B overflow dissolved oxygen,AI 4-20 mA,mg/L,0,20,5,12,critical,AI02,5,AI02:I.Ch5Data
+Line[2].FT,Line 2A flow,AI 4-20 mA,L/min,0,300,56,84,high,AI02,6,AI02:I.Ch6Data
+Line[2].PT,Line 2A header pressure,AI 4-20 mA,bar,0,2.5,0.08,0.6,high,AI02,7,AI02:I.Ch7Data
+Line[2].TT,Line 2A temperature,AI 4-20 mA,C,0,50,26,31,high,AI03,0,AI03:I.Ch0Data
+Line[2].DOin,Line 2A inlet dissolved oxygen,AI 4-20 mA,mg/L,0,20,6,12,high,AI03,1,AI03:I.Ch1Data
+Line[2].DOout,Line 2A overflow dissolved oxygen,AI 4-20 mA,mg/L,0,20,5,12,critical,AI03,2,AI03:I.Ch2Data
+Line[3].FT,Line 2B flow,AI 4-20 mA,L/min,0,300,56,84,high,AI03,3,AI03:I.Ch3Data
+Line[3].PT,Line 2B header pressure,AI 4-20 mA,bar,0,2.5,0.08,0.6,high,AI03,4,AI03:I.Ch4Data
+Line[3].TT,Line 2B temperature,AI 4-20 mA,C,0,50,26,31,high,AI03,5,AI03:I.Ch5Data
+Line[3].DOin,Line 2B inlet dissolved oxygen,AI 4-20 mA,mg/L,0,20,6,12,high,AI03,6,AI03:I.Ch6Data
+Line[3].DOout,Line 2B overflow dissolved oxygen,AI 4-20 mA,mg/L,0,20,5,12,critical,AI03,7,AI03:I.Ch7Data
+Line[4].FT,Line 3A flow,AI 4-20 mA,L/min,0,300,56,84,high,AI04,0,AI04:I.Ch0Data
+Line[4].PT,Line 3A header pressure,AI 4-20 mA,bar,0,2.5,0.08,0.6,high,AI04,1,AI04:I.Ch1Data
+Line[4].TT,Line 3A temperature,AI 4-20 mA,C,0,50,26,31,high,AI04,2,AI04:I.Ch2Data
+Line[4].DOin,Line 3A inlet dissolved oxygen,AI 4-20 mA,mg/L,0,20,6,12,high,AI04,3,AI04:I.Ch3Data
+Line[4].DOout,Line 3A overflow dissolved oxygen,AI 4-20 mA,mg/L,0,20,5,12,critical,AI04,4,AI04:I.Ch4Data
+Line[5].FT,Line 3B flow,AI 4-20 mA,L/min,0,300,56,84,high,AI04,5,AI04:I.Ch5Data
+Line[5].PT,Line 3B header pressure,AI 4-20 mA,bar,0,2.5,0.08,0.6,high,AI04,6,AI04:I.Ch6Data
+Line[5].TT,Line 3B temperature,AI 4-20 mA,C,0,50,26,31,high,AI04,7,AI04:I.Ch7Data
+Line[5].DOin,Line 3B inlet dissolved oxygen,AI 4-20 mA,mg/L,0,20,6,12,high,AI05,0,AI05:I.Ch0Data
+Line[5].DOout,Line 3B overflow dissolved oxygen,AI 4-20 mA,mg/L,0,20,5,12,critical,AI05,1,AI05:I.Ch1Data
+Line[0].ZT,Line 1A mean valve position,AI 4-20 mA,%,0,100,,,low,AI05,2,AI05:I.Ch2Data
+Line[1].ZT,Line 1B mean valve position,AI 4-20 mA,%,0,100,,,low,AI05,3,AI05:I.Ch3Data
+Line[2].ZT,Line 2A mean valve position,AI 4-20 mA,%,0,100,,,low,AI05,4,AI05:I.Ch4Data
+Line[3].ZT,Line 2B mean valve position,AI 4-20 mA,%,0,100,,,low,AI05,5,AI05:I.Ch5Data
+Line[4].ZT,Line 3A mean valve position,AI 4-20 mA,%,0,100,,,low,AI05,6,AI05:I.Ch6Data
+Line[5].ZT,Line 3B mean valve position,AI 4-20 mA,%,0,100,,,low,AI05,7,AI05:I.Ch7Data
+WQ_NH3,Ammonia,AI 4-20 mA,mg/L,0,10,,0.25,critical,AI06,0,AI06:I.Ch0Data
+WQ_NO2,Nitrite,AI 4-20 mA,mg/L,0,5,,0,critical,AI06,1,AI06:I.Ch1Data
+WQ_NO3,Nitrate,AI 4-20 mA,mg/L,0,200,,0,medium,AI06,2,AI06:I.Ch2Data
+WQ_PH,pH,AI 4-20 mA,,0,14,6.8,8.2,high,AI06,3,AI06:I.Ch3Data
+WQ_ALK,Alkalinity,AI 4-20 mA,mg/L,0,300,,100,medium,AI06,4,AI06:I.Ch4Data
+WQ_TURB,Turbidity,AI 4-20 mA,NTU,0,100,,15,medium,AI06,5,AI06:I.Ch5Data
+WQ_CAH,Calcium hardness,AI 4-20 mA,mg/L,0,500,,200,medium,AI06,6,AI06:I.Ch6Data
+WQ_HARD,Total water hardness,AI 4-20 mA,mg/L CaCO3,0,500,,,low,AI06,7,AI06:I.Ch7Data
+PumpRun,Pump running feedback,DI,,,,,,,DI01,0,DI01:I.Data.0
+PumpFault,Pump fault,DI,,,,,,,DI01,1,DI01:I.Data.1
+SumpLow,Sump low level,DI,,,,,,,DI01,2,DI01:I.Data.2
+PumpCmd,Pump start command,DO,,,,,,,DO01,0,DO01:O.Data.0
+Horn,Alarm horn,DO,,,,,,,DO01,1,DO01:O.Data.1
+VFD_Spd_mA,Pump drive speed reference,AO 4-20 mA,%,0,100,,,,AO01,0,AO01:O.Ch0Data
+AerValve_mA,Aeration valve,AO 4-20 mA,%,0,100,,,,AO01,1,AO01:O.Ch1Data
+Heater_mA,Heater,AO 4-20 mA,%,0,100,,,,AO01,2,AO01:O.Ch2Data
+Chiller_mA,Chiller,AO 4-20 mA,%,0,100,,,,AO01,3,AO01:O.Ch3Data
+JarBus (line 1A),"Jar sensor bus, 18 jars x 4 registers (flow, oxygen out, pressure, temperature, x100)",Bus,,,,,,,Modbus RTU interface,JarBus[0..71],JarBus[0]
+JarBus (line 1B),"Jar sensor bus, 18 jars x 4 registers (flow, oxygen out, pressure, temperature, x100)",Bus,,,,,,,Modbus RTU interface,JarBus[80..151],JarBus[80]
+JarBus (line 2A),"Jar sensor bus, 18 jars x 4 registers (flow, oxygen out, pressure, temperature, x100)",Bus,,,,,,,Modbus RTU interface,JarBus[160..231],JarBus[160]
+JarBus (line 2B),"Jar sensor bus, 18 jars x 4 registers (flow, oxygen out, pressure, temperature, x100)",Bus,,,,,,,Modbus RTU interface,JarBus[240..311],JarBus[240]
+JarBus (line 3A),"Jar sensor bus, 18 jars x 4 registers (flow, oxygen out, pressure, temperature, x100)",Bus,,,,,,,Modbus RTU interface,JarBus[320..391],JarBus[320]
+JarBus (line 3B),"Jar sensor bus, 18 jars x 4 registers (flow, oxygen out, pressure, temperature, x100)",Bus,,,,,,,Modbus RTU interface,JarBus[400..471],JarBus[400]
